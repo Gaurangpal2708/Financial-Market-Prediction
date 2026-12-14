@@ -1,6 +1,7 @@
 # Agentic AI Financial Prediction System
 
 **Author:** gaurang pal 
+
 **Usage Notice:** This repository is shared publicly for portfolio, research, and evaluation purposes only. Reuse, redistribution, modification, or submission of this work as one’s own without explicit permission from the author is not allowed.
 
 ## Overview
@@ -105,18 +106,11 @@ The system intentionally outputs HOLD for ambiguous signals — a BUY or SELL is
 only triggered when market momentum, sentiment, and graph agreement all point 
 in the same direction simultaneously.
 
----
 
-## Research
 
-This system was developed as part of a research paper submitted to **ICCET 2026** 
-— currently under review. The paper formalizes the volatility-adaptive weighting 
-scheme and the sigmoid confidence calibration approach.
 
 ---
 
 ## Live Demo
-
-https://agentic-ai-stock-predictor.streamlit.app/
-
+https://financial-prediction.streamlit.app/
 ---
