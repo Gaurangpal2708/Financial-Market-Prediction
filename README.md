@@ -1,6 +1,6 @@
 # Agentic AI Financial Prediction System
 
-**Author:** Vrinda Gupta  
+**Author:** gaurang pal 
 **Usage Notice:** This repository is shared publicly for portfolio, research, and evaluation purposes only. Reuse, redistribution, modification, or submission of this work as one’s own without explicit permission from the author is not allowed.
 
 ## Overview
@@ -79,16 +79,7 @@ would cap confidence at 35% even for strong signals.
 
 ---
 
-## Data Notes
 
-The Twitter sentiment cache (245MB) is hosted on Hugging Face and downloaded 
-automatically at runtime — no setup needed:
-
-→ [vrindu34/agentic-ai-sentiment-data](https://huggingface.co/datasets/vrindu34/agentic-ai-sentiment-data)
-
-The raw Twitter dataset (`twitter_processed.csv`, 234MB) is not included — it 
-was used only during preprocessing to generate the cache. If you want to 
-regenerate the cache from scratch, run `preprocess.py` on the original dataset.
 
 ---
 
